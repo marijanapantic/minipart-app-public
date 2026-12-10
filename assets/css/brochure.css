@@ -1,0 +1,171 @@
+/* This prototype is deliberately scoped to the Serbian brochure page. */
+.brochure-prototype { --bp-ink: #482151; --bp-purple: #723684; --bp-muted: #756b79; --bp-line: #e4dce7; background: #fdfcfe; color: var(--bp-ink); width: 100%; }
+.brochure-prototype *, .brochure-prototype *::before, .brochure-prototype *::after { box-sizing: border-box; }
+.brochure-prototype [hidden] { display: none !important; }
+.brochure-prototype :is(a,button,summary):focus-visible { outline: 3px solid #b875ca; outline-offset: 4px; }
+.brochure-prototype .chapter-icon { width: 22px; height: 22px; flex: 0 0 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.brochure-prototype .brochure-page { display: block; max-width: 1280px; width: 100%; margin: 0 auto 80px; padding: 0 12px; }
+.brochure-grid { display: grid; grid-template-columns: minmax(0,1fr) 280px; gap: 80px; align-items: start; }
+.brochure-action { width: 100%; min-height: 46px; border-radius: 7px; display: flex; justify-content: center; align-items: center; gap: 9px; padding: 10px; text-decoration: none; font-size: 17px; font-weight: 600; }
+.brochure-action-secondary { margin-top: 0; color: var(--bp-purple); border: 1px solid #b592c3; background: #faf7fb; cursor: pointer; }
+.brochure-small { color: var(--bp-muted); font-size: 13px; line-height: 1.5; margin: 10px 0 20px; }
+.brochure-main { min-width: 0; }
+.brochure-reader { --brochure-zoom: 100%; border: 1px solid #d8d0dd; border-radius: 11px; overflow: hidden; background: #e7e3e9; scroll-margin-top: 20px; }
+.brochure-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #482e52; padding: 9px 12px; color: white; }
+.brochure-toolbar button { display: flex; gap: 8px; justify-content: center; align-items: center; min-width: 36px; height: 36px; border: 1px solid transparent; border-radius: 5px; background: transparent; color: white; font-size: 24px; padding: 0 7px; line-height: 1; }
+.brochure-toolbar #brochure-toc-toggle { font-size: 14px; }
+.brochure-toolbar button:hover:not(:disabled), .brochure-toolbar button[aria-expanded=true] { background: #ffffff20; }
+.brochure-toolbar button:disabled { opacity: .3; cursor: default; }
+.brochure-paging, .brochure-view-controls { display: flex; align-items: center; gap: 3px; }
+#brochure-page-status { text-align: center; min-width: 88px; font-size: 14px; background: #ffffffed; color: #482e52; border-radius: 4px; padding: 5px 10px; }
+#brochure-zoom-status { font-size: 12px; min-width: 35px; text-align: center; }
+.brochure-toc { background: #f6f1f8; padding: 16px; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; border-bottom: 1px solid var(--bp-line); }
+.brochure-toc button { border: 1px solid #d8c8df; background: white; border-radius: 5px; padding: 10px 12px; text-align: left; color: #674071; font-size: 14px; }
+.brochure-toc button[aria-current=true] { background: #e8d8ee; border-color: #b892c6; }
+.brochure-reader:fullscreen { overflow: auto; border-radius: 0; width: 100%; background: #e7e3e9; }
+.brochure-reader:fullscreen .brochure-toolbar { position: sticky; top: 0; z-index: 2; }
+.brochure-reader-feedback { padding: 12px; color: #482151; margin: 0; }
+@media (max-width: 1100px) {
+  .brochure-prototype .brochure-page { padding-inline: 8px; }
+  .brochure-grid { grid-template-columns: minmax(0,1fr) 244px; gap: 52px; }
+}
+@media (max-width: 950px) {
+  .brochure-prototype .brochure-page { padding-inline: 28px; }
+  .brochure-grid { grid-template-columns: minmax(0,1fr); gap: 48px; }
+  #brochure-toc-toggle span { display: none; }
+  .brochure-action { font-size: 16px; }
+}
+@media (max-width: 620px) {
+  .brochure-prototype .brochure-page { padding-inline: 20px; }
+  .brochure-grid { display: flex; flex-direction: column; gap: 30px; }
+  .brochure-main { width: 100%; order: -1; }
+  .brochure-toolbar { display: grid; grid-template-columns: auto 1fr; padding: 8px 12px; gap: 4px; }
+  .brochure-paging { justify-self: end; }
+  .brochure-view-controls { grid-column: 1 / -1; justify-content: center; padding-top: 4px; border-top: 1px solid #ffffff20; }
+  .brochure-toolbar button { min-width: 32px; padding: 0 5px; }
+  .brochure-toolbar .chapter-icon { width: 19px; height: 19px; }
+  #brochure-page-status { min-width: 62px; padding: 5px 7px; }
+  #brochure-zoom-status { min-width: 31px; }
+  .brochure-toc { grid-template-columns: 1fr; }
+  .brochure-prototype .brochure-page { margin-bottom: 50px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .brochure-action, .brochure-toolbar button { transition: background .15s ease; }
+}
+
+/* Page previews are rendered directly from the downloadable PDF. */
+.brochure-action-secondary:hover { background: #f0e6f4; }
+.brochure-small a { color: var(--bp-purple); text-underline-offset: 3px; }
+.brochure-stage { overflow: auto; max-height: 85vh; overscroll-behavior: contain; }
+.brochure-book { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; width: var(--brochure-zoom); padding: 20px; }
+.brochure-sheet { min-width: 0; background: white; border: 1px solid #ddd5df; box-shadow: 0 7px 12px #2e21351b; }
+.brochure-sheet img { display: block; width: 100%; height: auto; }
+.brochure-reader:fullscreen .brochure-stage { max-height: calc(100vh - 70px); }
+@media (max-width: 950px) {
+  .brochure-book { grid-template-columns: minmax(0,1fr); padding: 12px; }
+}
+@media (max-width: 620px) {
+  .brochure-reader:fullscreen .brochure-stage { max-height: calc(100vh - 110px); }
+}
+
+/* StPageFlip is an enhancement; the original grid remains the failure fallback. */
+.brochure-reader.is-flipbook .brochure-book-space { padding: 16px; overflow: hidden; }
+.brochure-reader.is-flipbook .brochure-book { margin-inline: auto; padding: 0; min-width: 0 !important; min-height: 0 !important; max-width: none !important; }
+.brochure-reader.is-flipbook .brochure-sheet { overflow: hidden; }
+.brochure-reader.is-flipbook .brochure-sheet img { height: 100%; object-fit: contain; user-select: none; -webkit-user-drag: none; }
+.brochure-reader.is-zoomed .brochure-book { pointer-events: none; }
+.brochure-reader.is-flipbook .brochure-stage { overflow: hidden; max-height: none; overscroll-behavior: auto; }
+.brochure-reader.is-flipbook.is-zoomed .brochure-stage { overflow: auto; max-height: 85vh; }
+.brochure-reader.is-flipbook.is-zoomed:fullscreen .brochure-stage { max-height: calc(100dvh - 110px); }
+.brochure-hint { text-align: center; }
+
+.brochure-visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.brochure-actions { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); gap: 14px; margin-top: 20px; }
+.brochure-actions .brochure-action { font-size: 16px; min-height: 54px; text-align: center; line-height: 1.3; }
+.brochure-word-label { white-space: nowrap; }
+.brochure-actions button:disabled { cursor: not-allowed; color: #75677a; background: #f5f2f6; border-color: #d7ccd9; }
+.brochure-glossary h2 { display: flex; align-items: flex-start; gap: 14px; font-size: 22px; line-height: 1.2; margin: 10px 0 24px; }
+.brochure-glossary h2 .chapter-icon { width: 2.4em; height: 2.4em; flex-basis: 2.4em; }
+.brochure-glossary dl { margin: 0; }
+.brochure-glossary dl > div { padding: 14px 0; border-bottom: 1px solid var(--bp-line); }
+.brochure-glossary dl > div:first-child { padding-top: 0; }
+.brochure-glossary dl > div:last-child { border-bottom: 0; }
+.brochure-glossary dt { font-size: 18px; line-height: 1.25; margin-bottom: 5px; }
+.brochure-glossary dd { margin: 0; font-size: 16px; line-height: 1.45; color: #403b43; }
+.brochure-audio { margin-top: 28px; scroll-margin-top: 24px; }
+.brochure-audio h2 { display: flex; align-items: center; gap: 12px; font-size: 27px; margin: 0 0 2px; }
+.brochure-audio h2 .chapter-icon { width: 40px; height: 40px; flex-basis: 40px; }
+.brochure-audio > p { font-size: 17px; line-height: 1.5; }
+.brochure-availability { color: #75677a; }
+.brochure-audio-player { display: flex; align-items: center; gap: 12px; background: #f5f0f7; border: 1px solid var(--bp-line); border-radius: 12px; padding: 16px; }
+.brochure-play { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #a789b1; border-radius: 50%; width: 32px; height: 32px; flex: 0 0 32px; padding: 4px; background: white; color: var(--bp-purple); }
+.brochure-play:disabled { cursor: not-allowed; opacity: .65; }
+.brochure-audio-player > .brochure-play { width: 40px; height: 40px; flex-basis: 40px; background: var(--bp-purple); color: white; }
+.brochure-audio-player input { min-width: 0; accent-color: var(--bp-purple); }
+.brochure-audio-player > input { flex: 1; width: 100%; }
+.brochure-volume { display: flex; align-items: center; gap: 6px; margin: 0; }
+.brochure-volume input { width: 55px; }
+.brochure-audio-player select { width: 65px; padding: 5px; border: 1px solid #d4c6db; border-radius: 5px; background: white; color: #66566d; }
+.brochure-audio-time, .brochure-audio-duration { font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 15px; }
+.brochure-audio h3 { font-size: 23px; margin: 28px 0 12px; }
+.brochure-audio-chapters { padding: 0; margin: 0; list-style: none; }
+.brochure-audio-chapters li { display: grid; grid-template-columns: 28px minmax(0,1fr) 32px 42px; align-items: center; gap: 12px; border-bottom: 1px solid var(--bp-line); padding: 12px 10px; }
+.brochure-audio-chapters > li > .chapter-icon { color: var(--bp-purple); }
+.brochure-audio-chapter-title { font-size: 17px; line-height: 1.4; }
+.brochure-audio-duration { text-align: right; color: #75677a; }
+@media (max-width: 1100px) and (min-width: 951px) {
+  .brochure-actions { gap: 8px; }
+  .brochure-actions .brochure-action { font-size: 14px; gap: 6px; }
+  .brochure-volume input { width: 36px; }
+}
+@media (max-width: 950px) {
+  .brochure-glossary dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 32px; }
+}
+@media (max-width: 620px) {
+  .brochure-actions { grid-template-columns: 1fr; gap: 10px; }
+  .brochure-audio-player { flex-wrap: wrap; gap: 10px; padding: 12px; }
+  .brochure-audio-player > input { flex-basis: calc(100% - 150px); width: auto; }
+  .brochure-volume { margin-left: auto; }
+  .brochure-audio-chapters li { gap: 8px; grid-template-columns: 22px minmax(0,1fr) 32px 36px; }
+  .brochure-glossary dl { display: block; }
+}
+@media (max-width: 767px) {
+  .brochure-actions { grid-template-columns: 1fr; }
+}
+
+.brochure-audio-intro { margin-top: 0; margin-left: 52px; }
+.brochure-audio > .brochure-availability { margin-left: 52px; }
+.brochure-audio > .brochure-narration-note { display: flex; align-items: baseline; gap: 8px; font-size: 13px; }
+.brochure-note-marker { color: var(--bp-purple); font-weight: 700; flex-shrink: 0; }
+#brochure-recording { width: 100%; }
+.brochure-play:not(:disabled) { cursor: pointer; }
+.brochure-play:not(:disabled):hover { background: #e9deef; color: var(--bp-ink); }
+
+/* Explicit tracks avoid browser/global range styles shifting the handle. */
+.brochure-audio-player input[type="range"] { --range-fill: 0%; appearance: none; -webkit-appearance: none; height: 24px; padding: 0; margin: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; cursor: pointer; }
+.brochure-audio-player input[type="range"]::-webkit-slider-runnable-track { height: 4px; border: 0; border-radius: 2px; background: linear-gradient(to right, var(--bp-purple) 0 var(--range-fill), #d8cfdd var(--range-fill) 100%); }
+.brochure-audio-player input[type="range"]::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; width: 14px; height: 14px; margin-top: -5px; border: 0; border-radius: 50%; background: var(--bp-purple); box-shadow: none; }
+.brochure-audio-player input[type="range"]::-moz-range-track { height: 4px; border: 0; border-radius: 2px; background: linear-gradient(to right, var(--bp-purple) 0 var(--range-fill), #d8cfdd var(--range-fill) 100%); }
+.brochure-audio-player input[type="range"]::-moz-range-progress { background: transparent; }
+.brochure-audio-player input[type="range"]::-moz-range-thumb { width: 14px; height: 14px; border: 0; border-radius: 50%; background: var(--bp-purple); box-shadow: none; }
+.brochure-audio-player input[type="range"]:focus-visible { outline: 2px solid var(--bp-purple); outline-offset: 4px; }
+.brochure-audio-player input[type="range"]:disabled { cursor: wait; opacity: .6; }
+.brochure-audio-player select { cursor: pointer; }
+.brochure-mute { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: 0 0 32px; padding: 4px; border: 0; border-radius: 4px; background: transparent; color: var(--bp-purple); cursor: pointer; }
+.brochure-mute:hover { background: #e9deef; }
+.brochure-current-track { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 16px; }
+.brochure-current-track button { border: 1px solid var(--bp-line); border-radius: 6px; background: white; color: var(--bp-purple); padding: 5px 10px; cursor: pointer; font: inherit; }
+.brochure-audio-chapters li.is-current { background: #f5f0f7; }
+
+/* A native modal keeps focus inside the mobile glossary and supports Escape. */
+html.brochure-glossary-open { overflow: hidden; }
+.brochure-glossary-toggle { position: fixed; right: max(20px, env(safe-area-inset-right)); bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 20; display: inline-flex; align-items: center; gap: 9px; min-height: 48px; padding: 12px 18px; border: 1px solid #ffffff60; border-radius: 30px; background: var(--bp-purple); color: white; box-shadow: 0 4px 18px #48215140; font: inherit; font-weight: 600; cursor: pointer; }
+.brochure-glossary-dialog { width: calc(100% - 32px); max-width: 640px; max-height: 85vh; max-height: 85dvh; padding: 20px 24px 28px; border: 1px solid var(--bp-line); border-radius: 16px; background: #fdfcfe; color: var(--bp-ink); overflow: auto; overscroll-behavior: contain; }
+.brochure-glossary-dialog::backdrop { background: #24112dcc; }
+.brochure-glossary-close { position: sticky; top: -20px; z-index: 1; display: flex; align-items: center; justify-content: flex-end; gap: 10px; width: 100%; min-height: 48px; margin: 0 0 12px; border: 0; background: #fdfcfe; color: var(--bp-purple); font: inherit; cursor: pointer; }
+.brochure-glossary-close span { font-size: 28px; }
+.brochure-glossary-dialog .brochure-glossary dl { display: block; }
+.brochure-glossary-dialog .brochure-glossary h2 { font-size: 21px; }
+@media (max-width: 950px) {
+  .brochure-prototype:has(.brochure-glossary-toggle:not([hidden])) { padding-bottom: 80px; }
+}

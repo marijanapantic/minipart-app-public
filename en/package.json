@@ -1,0 +1,21 @@
+{
+  "name": "minipart-app",
+  "version": "1.0.0",
+  "description": "## Staging limesurver server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "preview:brochure": "bundle exec jekyll serve --config _config.yml,_config.brochure-preview.yml --host 127.0.0.1 --port 4000 --destination _site-brochure",
+    "check:brochure-withdrawal": "node scripts/check-brochure-withdrawal.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "tinacms": "^2.8.3"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "^1.10.3",
+    "@types/node": "^24.5.0"
+  }
+}
