@@ -1,0 +1,106 @@
+/* Scoped to the bilingual Formal Methods pages. */
+.formal-methods {
+  display: block;
+  width: 60%;
+  margin: 0 auto 100px;
+  color: #5a2d51;
+  line-height: 1.5;
+}
+
+.formal-methods h2 {
+  margin: 0 0 24px;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  line-height: 1.3;
+}
+
+.formal-methods-intro {
+  margin: 0 0 48px;
+}
+
+/* Reuse the Informal Methods panel, spacing, and typography. */
+.formal-methods-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  padding-left: 15%;
+  padding-right: 15%;
+}
+
+.formal-method summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.formal-method summary::-webkit-details-marker {
+  display: none;
+}
+
+.formal-method-icon {
+  width: 20px;
+  height: auto;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.formal-method-arrow {
+  width: 10px;
+  height: auto;
+  margin-left: 4px;
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+
+.formal-method[open] .formal-method-arrow {
+  transform: rotate(180deg);
+}
+
+.formal-method summary:focus-visible {
+  outline: 2px solid #5a2d51;
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+.formal-method-body {
+  margin: 24px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.formal-method-body p,
+.formal-method-body ul {
+  margin: 0 0 16px;
+}
+
+.formal-method-body ul {
+  padding-inline-start: 1.5em;
+  list-style: disc outside;
+  text-align: left;
+}
+
+.formal-method-body li + li {
+  margin-top: 8px;
+}
+
+.formal-method-body > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .formal-methods-list {
+    padding-left: 7%;
+    padding-right: 7%;
+  }
+
+  .formal-method-body {
+    margin: 24px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .formal-method-arrow {
+    transition: none;
+  }
+}

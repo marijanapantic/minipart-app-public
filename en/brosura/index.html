@@ -1,0 +1,553 @@
+
+
+
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="stylesheet" href="/assets/css/brochure.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <title>MINIPART</title>
+  <link rel="icon" type="image/x-icon" href="/assets/images/Minipart logo.png" />
+</head>
+
+<body class="brochure-prototype">
+  <header style="background-image: url('/assets/images/Header%20background%20-%20Open%20science.webp')">
+  <div id="menu-div">
+    <div class="responsive-elements">
+      <div class="logo-box">
+        <img
+          src="/assets/images/Minipart logo.png"
+          alt="Minipart logo"
+          id="minipart-logo"
+        />
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+      <div class="flags-container">
+    
+
+  <a href="#" class="active-flag">
+    <img src="/assets/images/Serbian flag.png" alt="Srpski" class="flags" />
+  </a>
+  <a href="/en/flyer/">
+    <img src="/assets/images/UK flag.png" alt="English" class="flags" />
+  </a>
+
+  
+</div>
+
+    </div>
+    <nav class="navigation">
+      <ul>
+        <!-- Home icon -->
+        <li>
+          <a
+            href="/en/"
+          >
+            <img
+              src="/assets/images/home icon.png"
+              alt="Home icon"
+              class="flags"
+              id="home-icon"
+            />
+          </a>
+        </li>
+
+        <!-- About -->
+        <li>
+          <a
+            href="/en/o-projektu.html"
+          >
+            О пројекту
+          </a>
+        </li>
+
+        <!-- Team -->
+        <li>
+          <a
+            href="/en/tim.html"
+          >
+            Тим
+          </a>
+        </li>
+
+        <!-- Results -->
+        <li>
+          <a
+            href="/en/rezultati.html"
+          >
+            Резултати
+          </a>
+        </li>
+
+        <!-- Open Science -->
+        <li>
+          <a
+            href="/en/otvorena-nauka.html"
+          >
+            Отворена наука
+          </a>
+        </li>
+
+        <!-- News -->
+        <li>
+          <a
+            href="/en/vesti.html"
+          >
+            Вести
+          </a>
+        </li>
+
+        <!-- Application -->
+        <li>
+          <a
+            href="/en/aplikacija.html"
+          >
+            Апликација
+          </a>
+        </li>
+
+        <!-- Contact -->
+        <li>
+          <a
+            href="/en/kontakt.html"
+          >
+            Контакт
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <h1>БРОШУРА</h1>
+  
+</header>
+
+  
+
+
+
+<main class="brochure-page">
+  <div class="brochure-grid">
+    <section class="brochure-main" aria-labelledby="brochure-title">
+      <h2 id="brochure-title" class="brochure-visually-hidden">Учешће грађана у планирању рударских подручја</h2>
+      <div class="brochure-reader" id="brochure-reader" data-page-label="Страница" data-hint="Превуците угао странице или користите стрелице за листање." data-zoom-hint="Померајте увећани приказ; за листање користите стрелице." data-fullscreen-label="Прикажи преко целог екрана" data-fullscreen-exit="Изађи из целог екрана" data-fullscreen-error="Преглед преко целог екрана није доступан у овом прегледачу." tabindex="-1" role="region" aria-label="Преглед брошуре">
+        <div class="brochure-toolbar" hidden>
+          <button type="button" id="brochure-toc-toggle" aria-expanded="false" aria-controls="brochure-toc"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>Странице</span></button>
+          <div class="brochure-paging">
+            <button type="button" data-direction="-1" aria-label="Претходне странице">‹</button>
+            <span id="brochure-page-status" role="status" aria-live="polite" aria-atomic="true"></span>
+            <button type="button" data-direction="1" aria-label="Следеће странице">›</button>
+          </div>
+          <div class="brochure-view-controls">
+            <button type="button" id="brochure-zoom-out" aria-label="Умањи приказ">−</button>
+            <output id="brochure-zoom-status" aria-live="polite" aria-label="Увећање приказа">100%</output>
+            <button type="button" id="brochure-zoom-in" aria-label="Увећај приказ">+</button>
+            <button type="button" id="brochure-fullscreen" aria-label="Прикажи преко целог екрана" aria-pressed="false" hidden>⛶</button>
+          </div>
+        </div>
+        <nav class="brochure-toc" id="brochure-toc" aria-label="Странице брошуре" hidden></nav>
+        <div class="brochure-stage" tabindex="0" role="region" aria-label="Странице PDF брошуре; при увећању померајте приказ">
+          <div class="brochure-book-space"><div class="brochure-book">
+            
+            
+            
+            <article class="brochure-sheet" data-title="Корица" aria-label="Страница 1 од 12">
+              <img src="/assets/images/brochure/page-01.webp" alt="Страница 1: Корица" width="1132" height="1600"  decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Мали речник просторног планирања" aria-label="Страница 2 од 12">
+              <img src="/assets/images/brochure/page-02.webp" alt="Страница 2: Мали речник просторног планирања" width="1132" height="1600"  decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="О пројекту МИНИПАРТ" aria-label="Страница 3 од 12">
+              <img src="/assets/images/brochure/page-03.webp" alt="Страница 3: О пројекту МИНИПАРТ" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Грађани желе да знају шта се планира" aria-label="Страница 4 од 12">
+              <img src="/assets/images/brochure/page-04.webp" alt="Страница 4: Грађани желе да знају шта се планира" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Од неповерења до стварног учешћа" aria-label="Страница 5 од 12">
+              <img src="/assets/images/brochure/page-05.webp" alt="Страница 5: Од неповерења до стварног учешћа" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Исти процес — различите перспективе" aria-label="Страница 6 од 12">
+              <img src="/assets/images/brochure/page-06.webp" alt="Страница 6: Исти процес — различите перспективе" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Зашто рударска подручја захтевају другачији приступ?" aria-label="Страница 7 од 12">
+              <img src="/assets/images/brochure/page-07.webp" alt="Страница 7: Зашто рударска подручја захтевају другачији приступ?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Различити људи — различите потребе" aria-label="Страница 8 од 12">
+              <img src="/assets/images/brochure/page-08.webp" alt="Страница 8: Различити људи — различите потребе" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Од добрих метода до успешног учешћа" aria-label="Страница 9 од 12">
+              <img src="/assets/images/brochure/page-09.webp" alt="Страница 9: Од добрих метода до успешног учешћа" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Које методе учешћа су нам на располагању?" aria-label="Страница 10 од 12">
+              <img src="/assets/images/brochure/page-10.webp" alt="Страница 10: Које методе учешћа су нам на располагању?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Које методе користити у различитим фазама планирања?" aria-label="Страница 11 од 12">
+              <img src="/assets/images/brochure/page-11.webp" alt="Страница 11: Које методе користити у различитим фазама планирања?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="О публикацији" aria-label="Страница 12 од 12">
+              <img src="/assets/images/brochure/page-12.webp" alt="Страница 12: О публикацији" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+          </div></div>
+        </div>
+        <p class="brochure-reader-feedback" role="status" hidden></p>
+      </div>
+      <p class="brochure-hint brochure-small" hidden>Превуците угао странице или користите стрелице за листање.</p>
+      <div class="brochure-actions" aria-label="Формати публикације">
+        <a class="brochure-action brochure-action-secondary" href="/assets/docs/minipart-preporuke-sr.pdf" download><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+  
+</svg>
+<span>Преузми PDF (17,6 MB)</span></a>
+        <a class="brochure-action brochure-action-secondary" href="/assets/docs/minipart-brosura-sr.docx" download><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M8 11h8M8 15h8M8 18h5" />
+  
+</svg>
+<span class="brochure-word-label">Преузми Word (DOCX, 37,1 KB)</span></a>
+        <a class="brochure-action brochure-action-secondary" href="#brochure-audio"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 14v-3a9 9 0 0 1 18 0v3" /><rect x="3" y="12" width="4" height="9" rx="2" /><rect x="17" y="12" width="4" height="9" rx="2" />
+  
+</svg>
+<span>Послушај публикацију</span></a>
+      </div>
+      <noscript><p class="brochure-small">Приказане су све странице. Оригинални PDF можете отворити или преузети преко везе испод брошуре.</p></noscript>
+      <section class="brochure-audio" id="brochure-audio" aria-labelledby="brochure-audio-title">
+        <h2 id="brochure-audio-title"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 14v-3a9 9 0 0 1 18 0v3" /><rect x="3" y="12" width="4" height="9" rx="2" /><rect x="17" y="12" width="4" height="9" rx="2" />
+  
+</svg>
+<span>Аудио-издање публикације</span></h2>
+        <p class="brochure-audio-intro">У складу са резултатима истраживања и препорукама пројекта МИНИПАРТ о унапређењу приступачности информација и инклузивности процеса просторног планирања, публикација је доступна и у аудио и приступачном текстуалном формату.</p>
+        
+                <audio id="brochure-recording" data-duration="2072" controls controlslist="nodownload" preload="none" aria-label="Цела аудио-публикација"><source src="/assets/audio/minipart-brosura-sr.mp3?v=2" type="audio/mpeg"></audio>
+        <p id="brochure-audio-feedback" class="brochure-small" role="status" hidden></p>
+        <p class="brochure-current-track" hidden><span aria-live="polite">Цела публикација</span> <button type="button" hidden>Цела публикација</button></p>
+        <div class="brochure-audio-player" data-labels="{&quot;full_audio&quot;:&quot;Цела аудио-публикација&quot;,&quot;full&quot;:&quot;Цела публикација&quot;,&quot;player&quot;:&quot;Аудио-плејер&quot;,&quot;play_full&quot;:&quot;Пусти целу публикацију&quot;,&quot;elapsed&quot;:&quot;Протекло време&quot;,&quot;seek&quot;:&quot;Положај у снимку&quot;,&quot;duration&quot;:&quot;Укупно трајање&quot;,&quot;mute&quot;:&quot;Искључи звук&quot;,&quot;volume&quot;:&quot;Јачина звука&quot;,&quot;speed&quot;:&quot;Брзина репродукције&quot;,&quot;chapters&quot;:&quot;Слушање по поглављима&quot;,&quot;play_chapter&quot;:&quot;Пусти поглавље&quot;,&quot;chapter_duration&quot;:&quot;Трајање поглавља&quot;,&quot;narration&quot;:&quot;Нарација је генерисана применом вештачке интелигенције. Код појединих речи могућа су одступања од стандардног изговора и акцентуације српског језика.&quot;,&quot;pause&quot;:&quot;Паузирај&quot;,&quot;play&quot;:&quot;Пусти&quot;,&quot;chapter&quot;:&quot;поглавље&quot;,&quot;of&quot;:&quot;од&quot;,&quot;error&quot;:&quot;Снимак тренутно није могуће репродуковати. Покушајте поново.&quot;,&quot;loading&quot;:&quot;Учитавање аудио-снимка…&quot;,&quot;now&quot;:&quot;Сада слушате:&quot;,&quot;unmute&quot;:&quot;Укључи звук&quot;,&quot;chapters_pending&quot;:&quot;Снимци по поглављима ће ускоро бити доступни.&quot;}" role="group" aria-label="Аудио-плејер" hidden>
+          <button type="button" class="brochure-play" aria-label="Пусти целу публикацију"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button>
+          <span class="brochure-audio-time" aria-label="Протекло време">0:00</span>
+          <input type="range" min="0" max="2072" value="0" step="1" disabled class="brochure-seek" aria-label="Положај у снимку">
+          <span class="brochure-audio-duration" aria-label="Укупно трајање">34:32</span>
+          <div class="brochure-volume"><button type="button" class="brochure-mute" aria-label="Искључи звук" aria-pressed="false"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 9h4l5-5v16l-5-5H3Z" fill="currentColor" stroke="none" /><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
+  
+</svg>
+</button><input type="range" min="0" max="100" value="100" class="brochure-volume-range" aria-label="Јачина звука"></div>
+          <select aria-label="Брзина репродукције"><option value="0.5">0,5×</option><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select>
+        </div>
+        <h3>Слушање по поглављима</h3>
+        
+        <ol class="brochure-audio-chapters">
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">1. Увод</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-01-sr.mp3" data-duration="15.69483" data-title="1. Увод" aria-label="Пусти поглавље 1: Увод"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">0:16</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">2. О пројекту МИНИПАРТ</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-02-sr.mp3" data-duration="131.694717" data-title="2. О пројекту МИНИПАРТ" aria-label="Пусти поглавље 2: О пројекту МИНИПАРТ"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">2:12</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">3. Анкета у Бору и Мајданпеку — Грађани желе да знају шта се планира</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-03-sr.mp3" data-duration="181.001111" data-title="3. Анкета у Бору и Мајданпеку — Грађани желе да знају шта се планира" aria-label="Пусти поглавље 3: Анкета у Бору и Мајданпеку — Грађани желе да знају шта се планира"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:01</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">4. Од неповерења до стварног учешћа</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-04-sr.mp3" data-duration="236.398798" data-title="4. Од неповерења до стварног учешћа" aria-label="Пусти поглавље 4: Од неповерења до стварног учешћа"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:56</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">5. Интервјуи са експертима — Исти процес, различите перспективе</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-05-sr.mp3" data-duration="197.015125" data-title="5. Интервјуи са експертима — Исти процес, различите перспективе" aria-label="Пусти поглавље 5: Интервјуи са експертима — Исти процес, различите перспективе"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:17</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">6. Зашто рударска подручја захтевају другачији приступ?</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-06-sr.mp3" data-duration="213.311791" data-title="6. Зашто рударска подручја захтевају другачији приступ?" aria-label="Пусти поглавље 6: Зашто рударска подручја захтевају другачији приступ?"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:33</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">7. Фокус групе — Различити људи, различите потребе</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-07-sr.mp3" data-duration="230.49059" data-title="7. Фокус групе — Различити људи, различите потребе" aria-label="Пусти поглавље 7: Фокус групе — Различити људи, различите потребе"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:50</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">8. Од добрих метода до успешног учешћа</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-08-sr.mp3" data-duration="220.068458" data-title="8. Од добрих метода до успешног учешћа" aria-label="Пусти поглавље 8: Од добрих метода до успешног учешћа"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:40</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">9. Које методе учешћа су нам на располагању?</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-09-sr.mp3" data-duration="136.303016" data-title="9. Које методе учешћа су нам на располагању?" aria-label="Пусти поглавље 9: Које методе учешћа су нам на располагању?"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">2:16</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">10. Које методе користити у различитим фазама планирања?</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-10-sr.mp3" data-duration="239.44195" data-title="10. Које методе користити у различитим фазама планирања?" aria-label="Пусти поглавље 10: Које методе користити у различитим фазама планирања?"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">3:59</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">11. Мали речник просторног планирања</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-11-sr.mp3" data-duration="173.150862" data-title="11. Мали речник просторног планирања" aria-label="Пусти поглавље 11: Мали речник просторног планирања"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">2:53</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">12. О публикацији</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-12-sr.mp3" data-duration="96.756576" data-title="12. О публикацији" aria-label="Пусти поглавље 12: О публикацији"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Трајање поглавља">1:37</span></li>
+          
+        </ol>
+        
+        <p class="brochure-small brochure-narration-note"><span class="brochure-note-marker" aria-hidden="true">*</span><span>Нарација је генерисана применом вештачке интелигенције. Код појединих речи могућа су одступања од стандардног изговора и акцентуације српског језика.</span></p>
+
+        
+      </section>
+    </section>
+    <aside id="brochure-glossary" class="brochure-glossary" aria-labelledby="brochure-glossary-title">
+      <h2 id="brochure-glossary-title"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>Мали речник<br>просторног планирања</span></h2>
+      <dl>
+        <div><dt>Просторно планирање</dt><dd>Утврђивање начина на који се простор користи и развија – где се гради, где су путеви, насеља, рудници и подручја која треба заштитити.</dd></div>
+      
+        <div><dt>Просторни план</dt><dd>Документ који прописује како се одређено подручје може користити и развијати, и која правила при томе важе.</dd></div>
+      
+        <div><dt>Урбанистички план</dt><dd>План који детаљније уређује изградњу и коришћење простора у насељу или његовом делу.</dd></div>
+      
+        <div><dt>План подручја посебне намене</dt><dd>Просторни план за подручје са посебном функцијом или значајем, на пример за рудник, велики инфраструктурни објекат или заштићено природно добро.</dd></div>
+      
+        <div><dt>Планско решење</dt><dd>Предлог или одлука у плану о томе како ће се неки простор користити или уредити.</dd></div>
+      
+        <div><dt>Експропријација</dt><dd>Законски поступак којим се, ради остваривања јавног интереса, земљиште или друга непокретност одузима власнику или се ограничава његово право својине, уз одговарајућу накнаду.</dd></div>
+      
+        <div><dt>Експлоатационо поље</dt><dd>Простор утврђен у складу са законом у чијим границама је одобрена експлоатација минералних сировина, укључујући простор потребан за обављање рударских радова.</dd></div>
+      
+        <div><dt>Учешће јавности, односно партиципација</dt><dd>Укључивање грађана и других заинтересованих страна у разговоре, изношење предлога и разматрање одлука које утичу на њихов простор и живот.</dd></div>
+      
+        <div><dt>Рани јавни увид</dt><dd>Почетна фаза израде планског документа у којој јавност има прилику да се упозна са основним циљевима и предложеним правцима развоја простора, као и да изнесе своја мишљења, предлоге и сугестије пре израде нацрта плана.</dd></div>
+      
+        <div><dt>Јавни увид</dt><dd>Период у којем свако може да погледа нацрт плана и достави примедбе.</dd></div>
+      
+        <div><dt>Примедба на план</dt><dd>Писано обраћање којим грађани и организације током јавног увида износе своја мишљења, предлоге или неслагања у вези са нацртом плана.</dd></div>
+      
+        <div><dt>Наручилац плана</dt><dd>Орган, институција или друго правно лице које покреће или наручује израду планског документа и обезбеђује услове за његову израду.</dd></div>
+      
+        <div><dt>Обрађивач плана</dt><dd>Стручни тим који израђује плански документ.</dd></div>
+      
+        <div><dt>Доносилац плана</dt><dd>Надлежни орган који званично усваја плански документ, чиме он постаје обавезујући за коришћење и уређење простора.</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <button type="button" class="brochure-glossary-toggle" aria-haspopup="dialog" aria-controls="brochure-glossary-dialog" aria-expanded="false" hidden><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>Речник</span></button>
+  <dialog id="brochure-glossary-dialog" class="brochure-glossary-dialog" aria-labelledby="brochure-glossary-title">
+    <button type="button" class="brochure-glossary-close" aria-label="Затвори речник">Затвори <span aria-hidden="true">×</span></button>
+  </dialog>
+</main>
+<script src="/assets/vendor/page-flip-2.0.7/page-flip.browser.js" defer></script>
+<script src="/assets/js/brochure.js?v=1797974221" defer></script>
+
+
+<script src="/assets/js/brochure-audio.js?v=1797974221" defer></script>
+
+
+<script src="/assets/js/brochure-glossary.js?v=1797974221" defer></script>
+
+
+ <img src="/assets/images/Footer background.jpg" alt="" id="circle-part" />
+<footer>
+  <div id="partners">
+    <a
+      href="https://fondzanauku.gov.rs/"
+      id="FZN-link"
+      target="_blank"
+    >
+      <img src="/assets/images/FZN empty.png" alt="Fond za nauku logo" />
+    </a>
+
+    <a href="https://iaus.ac.rs/" id="IAUS-link" target="_blank"
+      ><img src="/assets/images/IAUS empty.png" alt="IAUS logo"
+    /></a>
+    <a
+      href="https://gef.bg.ac.rs/"
+      id="GF-link"
+      target="_blank"
+      ><img src="/assets/images/UBGEF empty.png" alt="Geografski fakultet logo"
+    /></a>
+    <a href="https://www.tfbor.bg.ac.rs/" id="TFB-link" target="_blank"
+      ><img
+        src="/assets/images/TFBor empty.png"
+        alt="Tehnicki fakultet Bor logo"
+    /></a>
+    <a href="https://ifdt.bg.ac.rs/" id="IFDT-link" target="_blank"
+      ><img src="/assets/images/IFDT empty.png" alt="IFDT logo"
+    /></a>
+  </div>
+  <p id="footer-text">Овај сајт је сачињен уз финансијску подршку Фонда за науку Републике Србије.<br />За садржину овог сајта је искључиво одговоран пројекат МИНИПАРТ и та садржина не изражава ставове Фонда за науку Републике Србије</p>
+  <div id="contact-div">
+    <address id="physical-address">
+      Контакт адреса:<br />
+      Булевар краља Александра 73/II<br />
+      11000 Београд, Србија<br />
+      info@minipart.rs
+    </address>
+    <address id="website-info" style="text-align: right">
+      <li>
+        <a
+          href="https://www.facebook.com/profile.php?id=61559019407001"
+          target="_blank"
+          ><img
+            src="/assets/images/Facebook logo.png"
+            alt="Facebook logo"
+            class=""
+        /></a>
+        <a href="https://www.instagram.com/minipart_prizma/" target="_blank"
+          ><img
+            src="/assets/images/Instagram logo.png"
+            alt="Instagram logo"
+            class=""
+        /></a>
+        <a href="https://www.linkedin.com/company/minipart/" target="_blank"
+          ><img
+            src="/assets/images/LinkedIn logo.png"
+            alt="LinkedIn logo"
+            class=""
+        /></a>
+      </li>
+      <br />
+      Дизајн: Љиљана Ђајић<br />
+      Веб-сајт: Владан Масић<br />
+      Copyright © 2026 МИНИПАРТ
+    </address>
+  </div>
+  <div id="below-address"></div>
+</footer>
+
+  <script src="/assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

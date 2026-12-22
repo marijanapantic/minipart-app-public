@@ -1,0 +1,554 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="stylesheet" href="/assets/css/brochure.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <title>MINIPART</title>
+  <link rel="icon" type="image/x-icon" href="/assets/images/Minipart logo.png" />
+</head>
+
+<body class="brochure-prototype">
+  <header style="background-image: url('/assets/images/Header%20background%20-%20Open%20science.webp')">
+  <div id="menu-div">
+    <div class="responsive-elements">
+      <div class="logo-box">
+        <img
+          src="/assets/images/Minipart logo.png"
+          alt="Minipart logo"
+          id="minipart-logo"
+        />
+      </div>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+      <div class="flags-container">
+    
+
+  <a href="/brosura/">
+    <img src="/assets/images/Serbian flag.png" alt="Srpski" class="flags" />
+  </a>
+  <a href="#" class="active-flag">
+    <img src="/assets/images/UK flag.png" alt="English" class="flags" />
+  </a>
+  
+</div>
+
+    </div>
+    <nav class="navigation">
+      <ul>
+        <!-- Home icon -->
+        <li>
+          <a
+            href="/index.en.html"
+          >
+            <img
+              src="/assets/images/home icon.png"
+              alt="Home icon"
+              class="flags"
+              id="home-icon"
+            />
+          </a>
+        </li>
+
+        <!-- About -->
+        <li>
+          <a
+            href="/about-project.html"
+          >
+            About project
+          </a>
+        </li>
+
+        <!-- Team -->
+        <li>
+          <a
+            href="/team.html"
+          >
+            Team
+          </a>
+        </li>
+
+        <!-- Results -->
+        <li>
+          <a
+            href="/results.html"
+          >
+            Results
+          </a>
+        </li>
+
+        <!-- Open Science -->
+        <li>
+          <a
+            href="/open-science.html"
+          >
+            Open science
+          </a>
+        </li>
+
+        <!-- News -->
+        <li>
+          <a
+            href="/news.html"
+          >
+            News
+          </a>
+        </li>
+
+        <!-- Application -->
+        <li>
+          <a
+            href="/application.html"
+          >
+            Application
+          </a>
+        </li>
+
+        <!-- Contact -->
+        <li>
+          <a
+            href="/contact.html"
+          >
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <h1>FLYER</h1>
+  
+</header>
+
+  
+
+
+<main class="brochure-page">
+  <div class="brochure-grid">
+    <section class="brochure-main" aria-labelledby="brochure-title">
+      <h2 id="brochure-title" class="brochure-visually-hidden">Public Participation in the Planning of Mining Areas</h2>
+      <div class="brochure-reader" id="brochure-reader" data-page-label="Page" data-hint="Drag a page corner or use the arrows to turn pages." data-zoom-hint="Pan the enlarged pages; use the arrows to turn pages." data-fullscreen-label="Enter fullscreen" data-fullscreen-exit="Exit fullscreen" data-fullscreen-error="Fullscreen viewing is not available in this browser." tabindex="-1" role="region" aria-label="Brochure reader">
+        <div class="brochure-toolbar" hidden>
+          <button type="button" id="brochure-toc-toggle" aria-expanded="false" aria-controls="brochure-toc"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>Pages</span></button>
+          <div class="brochure-paging">
+            <button type="button" data-direction="-1" aria-label="Previous pages">‹</button>
+            <span id="brochure-page-status" role="status" aria-live="polite" aria-atomic="true"></span>
+            <button type="button" data-direction="1" aria-label="Next pages">›</button>
+          </div>
+          <div class="brochure-view-controls">
+            <button type="button" id="brochure-zoom-out" aria-label="Zoom out">−</button>
+            <output id="brochure-zoom-status" aria-live="polite" aria-label="Zoom level">100%</output>
+            <button type="button" id="brochure-zoom-in" aria-label="Zoom in">+</button>
+            <button type="button" id="brochure-fullscreen" aria-label="Enter fullscreen" aria-pressed="false" hidden>⛶</button>
+          </div>
+        </div>
+        <nav class="brochure-toc" id="brochure-toc" aria-label="Brochure pages" hidden></nav>
+        <div class="brochure-stage" tabindex="0" role="region" aria-label="PDF brochure pages; scroll to pan when zoomed">
+          <div class="brochure-book-space"><div class="brochure-book">
+            
+            
+            
+            <article class="brochure-sheet" data-title="Cover" aria-label="Page 1 of 12">
+              <img src="/assets/images/brochure-en/page-01.webp" alt="Page 1: Cover" width="1132" height="1600"  decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="A short glossary of spatial planning" aria-label="Page 2 of 12">
+              <img src="/assets/images/brochure-en/page-02.webp" alt="Page 2: A short glossary of spatial planning" width="1132" height="1600"  decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="About the MINIPART project" aria-label="Page 3 of 12">
+              <img src="/assets/images/brochure-en/page-03.webp" alt="Page 3: About the MINIPART project" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Citizens want to know what is being planned" aria-label="Page 4 of 12">
+              <img src="/assets/images/brochure-en/page-04.webp" alt="Page 4: Citizens want to know what is being planned" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="From distrust to meaningful participation" aria-label="Page 5 of 12">
+              <img src="/assets/images/brochure-en/page-05.webp" alt="Page 5: From distrust to meaningful participation" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="The same process, different perspectives" aria-label="Page 6 of 12">
+              <img src="/assets/images/brochure-en/page-06.webp" alt="Page 6: The same process, different perspectives" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Why do mining areas require a different approach?" aria-label="Page 7 of 12">
+              <img src="/assets/images/brochure-en/page-07.webp" alt="Page 7: Why do mining areas require a different approach?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="What did we learn from the focus groups?" aria-label="Page 8 of 12">
+              <img src="/assets/images/brochure-en/page-08.webp" alt="Page 8: What did we learn from the focus groups?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="What needs to change?" aria-label="Page 9 of 12">
+              <img src="/assets/images/brochure-en/page-09.webp" alt="Page 9: What needs to change?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="What participatory methods are available?" aria-label="Page 10 of 12">
+              <img src="/assets/images/brochure-en/page-10.webp" alt="Page 10: What participatory methods are available?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="Which methods should be used at different stages of planning?" aria-label="Page 11 of 12">
+              <img src="/assets/images/brochure-en/page-11.webp" alt="Page 11: Which methods should be used at different stages of planning?" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+            
+            
+            <article class="brochure-sheet" data-title="About the publication" aria-label="Page 12 of 12">
+              <img src="/assets/images/brochure-en/page-12.webp" alt="Page 12: About the publication" width="1132" height="1600" loading="lazy" decoding="async">
+            </article>
+            
+          </div></div>
+        </div>
+        <p class="brochure-reader-feedback" role="status" hidden></p>
+      </div>
+      <p class="brochure-hint brochure-small" hidden>Drag a page corner or use the arrows to turn pages.</p>
+      <div class="brochure-actions" aria-label="Publication formats">
+        <a class="brochure-action brochure-action-secondary" href="/assets/docs/minipart-preporuke-en.pdf" download><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" />
+  
+</svg>
+<span>Download PDF (4.7 MB)</span></a>
+        <a class="brochure-action brochure-action-secondary" href="/assets/docs/minipart-brosura-en.docx" download><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M14 2H5v20h14V7l-5-5Zm0 0v5h5M8 11h8M8 15h8M8 18h5" />
+  
+</svg>
+<span class="brochure-word-label">Download Word (DOCX, 36.6 KB)</span></a>
+        <a class="brochure-action brochure-action-secondary" href="#brochure-audio"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 14v-3a9 9 0 0 1 18 0v3" /><rect x="3" y="12" width="4" height="9" rx="2" /><rect x="17" y="12" width="4" height="9" rx="2" />
+  
+</svg>
+<span>Listen to the publication</span></a>
+      </div>
+      <noscript><p class="brochure-small">All pages are displayed. You can open or download the original PDF using the link below the brochure.</p></noscript>
+      <section class="brochure-audio" id="brochure-audio" aria-labelledby="brochure-audio-title">
+        <h2 id="brochure-audio-title"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 14v-3a9 9 0 0 1 18 0v3" /><rect x="3" y="12" width="4" height="9" rx="2" /><rect x="17" y="12" width="4" height="9" rx="2" />
+  
+</svg>
+<span>Audio edition of the publication</span></h2>
+        <p class="brochure-audio-intro">In line with the MINIPART project’s recommendations for accessible information and inclusive spatial planning, this publication is available in audio and accessible Word formats.</p>
+        
+                <audio id="brochure-recording" data-duration="1941" controls controlslist="nodownload" preload="none" aria-label="Full audio publication"><source src="/assets/audio/minipart-brosura-en.mp3" type="audio/mpeg"></audio>
+        <p id="brochure-audio-feedback" class="brochure-small" role="status" hidden></p>
+        <p class="brochure-current-track" hidden><span aria-live="polite">Full publication</span> <button type="button" hidden>Full publication</button></p>
+        <div class="brochure-audio-player" data-labels="{&quot;full_audio&quot;:&quot;Full audio publication&quot;,&quot;full&quot;:&quot;Full publication&quot;,&quot;player&quot;:&quot;Audio player&quot;,&quot;play_full&quot;:&quot;Play full publication&quot;,&quot;elapsed&quot;:&quot;Elapsed time&quot;,&quot;seek&quot;:&quot;Playback position&quot;,&quot;duration&quot;:&quot;Total duration&quot;,&quot;mute&quot;:&quot;Mute&quot;,&quot;volume&quot;:&quot;Volume&quot;,&quot;speed&quot;:&quot;Playback speed&quot;,&quot;chapters&quot;:&quot;Listen by chapter&quot;,&quot;play_chapter&quot;:&quot;Play chapter&quot;,&quot;chapter_duration&quot;:&quot;Chapter duration&quot;,&quot;narration&quot;:&quot;The narration was generated using artificial intelligence. The pronunciation and stress of some words may differ from standard English.&quot;,&quot;pause&quot;:&quot;Pause&quot;,&quot;play&quot;:&quot;Play&quot;,&quot;chapter&quot;:&quot;chapter&quot;,&quot;of&quot;:&quot;of&quot;,&quot;error&quot;:&quot;This recording cannot be played at the moment. Please try again.&quot;,&quot;loading&quot;:&quot;Loading audio recording…&quot;,&quot;now&quot;:&quot;Now playing:&quot;,&quot;unmute&quot;:&quot;Unmute&quot;,&quot;chapters_pending&quot;:&quot;Chapter recordings will be available soon.&quot;}" role="group" aria-label="Audio player" hidden>
+          <button type="button" class="brochure-play" aria-label="Play full publication"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button>
+          <span class="brochure-audio-time" aria-label="Elapsed time">0:00</span>
+          <input type="range" min="0" max="1941" value="0" step="1" disabled class="brochure-seek" aria-label="Playback position">
+          <span class="brochure-audio-duration" aria-label="Total duration">32:21</span>
+          <div class="brochure-volume"><button type="button" class="brochure-mute" aria-label="Mute" aria-pressed="false"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 9h4l5-5v16l-5-5H3Z" fill="currentColor" stroke="none" /><path d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
+  
+</svg>
+</button><input type="range" min="0" max="100" value="100" class="brochure-volume-range" aria-label="Volume"></div>
+          <select aria-label="Playback speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+        </div>
+        <h3>Listen by chapter</h3>
+        
+        <ol class="brochure-audio-chapters">
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">1. Introduction</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-01-en.mp3" data-duration="15" data-title="1. Introduction" aria-label="Play chapter 1: Introduction"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">0:15</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">2. About the MINIPART project</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-02-en.mp3" data-duration="125" data-title="2. About the MINIPART project" aria-label="Play chapter 2: About the MINIPART project"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">2:05</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">3. Survey in Bor and Majdanpek – citizens want to know what is being planned</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-03-en.mp3" data-duration="168" data-title="3. Survey in Bor and Majdanpek – citizens want to know what is being planned" aria-label="Play chapter 3: Survey in Bor and Majdanpek – citizens want to know what is being planned"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">2:48</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">4. From distrust to meaningful participation</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-04-en.mp3" data-duration="205" data-title="4. From distrust to meaningful participation" aria-label="Play chapter 4: From distrust to meaningful participation"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:25</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">5. Expert interviews – the same process, different perspectives</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-05-en.mp3" data-duration="194" data-title="5. Expert interviews – the same process, different perspectives" aria-label="Play chapter 5: Expert interviews – the same process, different perspectives"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:14</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">6. Why do mining areas require a different approach?</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-06-en.mp3" data-duration="201" data-title="6. Why do mining areas require a different approach?" aria-label="Play chapter 6: Why do mining areas require a different approach?"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:21</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">7. Focus groups – different people, different needs</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-07-en.mp3" data-duration="217" data-title="7. Focus groups – different people, different needs" aria-label="Play chapter 7: Focus groups – different people, different needs"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:37</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">8. From good methods to successful participation</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-08-en.mp3" data-duration="215" data-title="8. From good methods to successful participation" aria-label="Play chapter 8: From good methods to successful participation"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:35</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">9. What participation methods are available – results of desk research</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-09-en.mp3" data-duration="118" data-title="9. What participation methods are available – results of desk research" aria-label="Play chapter 9: What participation methods are available – results of desk research"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">1:58</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">10. Which methods should be used at different stages of planning?</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-10-en.mp3" data-duration="229" data-title="10. Which methods should be used at different stages of planning?" aria-label="Play chapter 10: Which methods should be used at different stages of planning?"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">3:49</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">11. A short glossary of spatial planning terms</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-11-en.mp3" data-duration="167" data-title="11. A short glossary of spatial planning terms" aria-label="Play chapter 11: A short glossary of spatial planning terms"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">2:47</span></li>
+          
+          <li><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M3 6h11M3 12h9M3 18h7M20 5v12" /><ellipse cx="17" cy="18" rx="3" ry="2" />
+  
+</svg>
+<span class="brochure-audio-chapter-title">12. About the publication</span><button type="button" class="brochure-play" disabled data-src="/assets/audio/chapter-12-en.mp3" data-duration="87" data-title="12. About the publication" aria-label="Play chapter 12: About the publication"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="m9 5 11 7-11 7Z" fill="currentColor" stroke="none" />
+  
+</svg>
+</button><span class="brochure-audio-duration" aria-label="Chapter duration">1:27</span></li>
+          
+        </ol>
+        
+        <p class="brochure-small brochure-narration-note"><span class="brochure-note-marker" aria-hidden="true">*</span><span>The narration was generated using artificial intelligence. The pronunciation and stress of some words may differ from standard English.</span></p>
+
+        
+      </section>
+    </section>
+    <aside id="brochure-glossary" class="brochure-glossary" aria-labelledby="brochure-glossary-title">
+      <h2 id="brochure-glossary-title"><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>A short glossary of<br>spatial planning</span></h2>
+      <dl>
+        <div><dt>Spatial Planning</dt><dd>Determining how land is used and developed – where buildings, roads, settlements and mines are located, and which areas need to be protected.</dd></div>
+      
+        <div><dt>Spatial Plan</dt><dd>A document that determines how a particular area may be used and developed, and the rules that apply.</dd></div>
+      
+        <div><dt>Urban Plan</dt><dd>A plan that provides more detailed rules for development and land use within a settlement or part of it.</dd></div>
+      
+        <div><dt>Special-Purpose Area Spatial Plan</dt><dd>A spatial plan for an area with a specific function or significance, such as a mine, a major infrastructure facility or a protected natural area.</dd></div>
+      
+        <div><dt>Planning Proposal</dt><dd>A proposal or decision included in a plan concerning how a particular area will be used or developed.</dd></div>
+      
+        <div><dt>Expropriation</dt><dd>A legal procedure through which land or other immovable property is acquired from its owner, or ownership rights are restricted in the public interest and are subject to appropriate compensation.</dd></div>
+      
+        <div><dt>Mining Exploitation Area</dt><dd>An area designated in accordance with the law within which mineral extraction has been authorised, including the land required for mining operations.</dd></div>
+      
+        <div><dt>Public Participation</dt><dd>The involvement of citizens and other stakeholders in discussions, proposals and consideration of decisions affecting their living environment and everyday lives.</dd></div>
+      
+        <div><dt>Early Public Inquiry</dt><dd>A stage at which the public can learn about the initial objectives and principles of a plan and submit suggestions before the draft plan is prepared.</dd></div>
+      
+        <div><dt>Public Inquiry</dt><dd>A period during which anyone can review a draft plan and submit comments or objections.</dd></div>
+      
+        <div><dt>Comment on a Plan</dt><dd>A written opinion, suggestion or objection submitted by citizens or organisations during the public inquiry.</dd></div>
+      
+        <div><dt>Plan Commissioner</dt><dd>A public authority, institution or other legal entity that initiates or commissions the preparation of a planning document and ensures that the necessary conditions for its preparation are in place.</dd></div>
+      
+        <div><dt>Plan Preparation Team</dt><dd>A team of professionals responsible for preparing a planning document.</dd></div>
+      
+        <div><dt>Plan-Adopting Authority</dt><dd>The competent authority that formally adopts a planning document, making it legally binding for land use and development.</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <button type="button" class="brochure-glossary-toggle" aria-haspopup="dialog" aria-controls="brochure-glossary-dialog" aria-expanded="false" hidden><svg class="chapter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <path d="M12 5v16M12 5C9 3 5 3 2 4v15c3-1 7-1 10 2 3-3 7-3 10-2V4c-3-1-7-1-10 1Z" />
+  
+</svg>
+<span>Glossary</span></button>
+  <dialog id="brochure-glossary-dialog" class="brochure-glossary-dialog" aria-labelledby="brochure-glossary-title">
+    <button type="button" class="brochure-glossary-close" aria-label="Close glossary">Close <span aria-hidden="true">×</span></button>
+  </dialog>
+</main>
+<script src="/assets/vendor/page-flip-2.0.7/page-flip.browser.js" defer></script>
+<script src="/assets/js/brochure.js?v=1797974221" defer></script>
+
+
+<script src="/assets/js/brochure-audio.js?v=1797974221" defer></script>
+
+
+<script src="/assets/js/brochure-glossary.js?v=1797974221" defer></script>
+
+ <img src="/assets/images/Footer background.jpg" alt="" id="circle-part" />
+<footer>
+  <div id="partners">
+    <a
+      href="https://fondzanauku.gov.rs/"
+      id="FZN-link-english"
+      target="_blank"
+    >
+      <img src="/assets/images/FZN empty.png" alt="Fond za nauku logo" />
+    </a>
+
+    <a href="https://iaus.ac.rs/" id="IAUS-link" target="_blank"
+      ><img src="/assets/images/IAUS empty.png" alt="IAUS logo"
+    /></a>
+    <a
+      href="https://gef.bg.ac.rs/"
+      id="GF-link-english"
+      target="_blank"
+      ><img src="/assets/images/UBGEF empty.png" alt="Geografski fakultet logo"
+    /></a>
+    <a href="https://www.tfbor.bg.ac.rs/" id="TFB-link" target="_blank"
+      ><img
+        src="/assets/images/TFBor empty.png"
+        alt="Tehnicki fakultet Bor logo"
+    /></a>
+    <a href="https://ifdt.bg.ac.rs/" id="IFDT-link" target="_blank"
+      ><img src="/assets/images/IFDT empty.png" alt="IFDT logo"
+    /></a>
+  </div>
+  <p id="footer-text">The website is supported by the Science Fund of the Republic of
+    Serbia.<br />
+    MINIPART project bears full responsibility for the content and does not
+    express the views of the Science Fund of the Republic of Serbia
+</p>
+  <div id="contact-div">
+    <address id="physical-address">
+      Contact address:<br />
+      Bulevar Kralja Aleksandra 73/II<br />
+      11000 Belgrade, Serbia<br />
+      info@minipart.rs
+    </address>
+    <address id="website-info" style="text-align: right">
+      <li>
+        <a
+          href="https://www.facebook.com/profile.php?id=61559019407001"
+          target="_blank"
+          ><img
+            src="/assets/images/Facebook logo.png"
+            alt="Facebook logo"
+            class=""
+        /></a>
+        <a href="https://www.instagram.com/minipart_prizma/" target="_blank"
+          ><img
+            src="/assets/images/Instagram logo.png"
+            alt="Instagram logo"
+            class=""
+        /></a>
+        <a href="https://www.linkedin.com/company/minipart/" target="_blank"
+          ><img
+            src="/assets/images/LinkedIn logo.png"
+            alt="LinkedIn logo"
+            class=""
+        /></a>
+      </li>
+      <br />
+      Design: Ljiljana Đajić<br />
+      Website: Vladan Masić<br />
+      Copyright © 2026 MINIPART
+    </address>
+  </div>
+  <div id="below-address"></div>
+</footer>
+
+  <script src="/assets/js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
